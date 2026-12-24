@@ -1,0 +1,2 @@
+date,tracked_wallets,in_profit_30d,with_open_positions,net_long,net_short,long_notional_usd,short_notional_usd,btc_long,btc_short,btc_long_notional_usd,btc_short_notional_usd,eth_long,eth_short,eth_long_notional_usd,eth_short_notional_usd,sol_long,sol_short,sol_long_notional_usd,sol_short_notional_usd,hype_long,hype_short,hype_long_notional_usd,hype_short_notional_usd
+2026-12-24,568,436,330,204,126,145971166,78366264,72,68,43695980,29814166,47,25,29740347,4985703,15,23,1723640,3696793,56,23,10976447,2733512
