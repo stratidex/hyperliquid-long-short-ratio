@@ -105,6 +105,8 @@ Cite as: *StratiDex, Hyperliquid long/short ratio of profitable traders, 2026-12
 
 Related data: [Hyperliquid trader statistics](https://github.com/stratidex/hyperliquid-trader-stats) — how many Hyperliquid traders make money, updated daily.
 
+Related tool: [Hyperliquid liquidation price calculator](https://stratidex.github.io/hyperliquid-liquidation-calculator/) — all markets, cross or isolated margin.
+
 ---
 
 Want to see what each of these traders holds, and copy one? [StratiDex](https://stratidex.io/traders) lists them every day —
