@@ -1,70 +1,70 @@
 # Hyperliquid long/short ratio of profitable traders (updated daily)
 
 Are the traders who make money on Hyperliquid long or short right now? Every day, [StratiDex](https://stratidex.io) reads the open
-positions of the wallets its radar tracks — 604 wallets kept from the accounts of Hyperliquid's public leaderboard — and
+positions of the wallets its radar tracks — 596 wallets kept from the accounts of Hyperliquid's public leaderboard — and
 publishes, **market by market**, how the ones in profit over the last 30 days are positioned: crypto, stock, index and commodity
 perps. No addresses, only aggregates.
 
-## Latest figures (2026-12-29)
+## Latest figures (2026-12-30)
 
-- **52 % long on BTC by number of traders** — 77 long, 70 short among the profitable traders holding it; by position size, 71 % long ($51.7 million long, $21.3 million short).
-- ETH: 67 % long (94 traders) · SOL: 50 % long (40 traders) · HYPE: 73 % long (102 traders).
-- **63 % of the profitable traders with open positions were net long** — 236 of 374.
-- Together they held $147.9 million of longs and $61.5 million of shorts.
+- **54 % long on BTC by number of traders** — 71 long, 61 short among the profitable traders holding it; by position size, 73 % long ($53.3 million long, $20.1 million short).
+- ETH: 66 % long (83 traders) · SOL: 50 % long (38 traders) · HYPE: 65 % long (96 traders).
+- **62 % of the profitable traders with open positions were net long** — 219 of 355.
+- Together they held $155.7 million of longs and $81.6 million of shorts.
 
 ### By market — traders in profit over 30 days
 
-466 tracked wallets were in profit over the last 30 days; 374 of them had open positions.
+437 tracked wallets were in profit over the last 30 days; 355 of them had open positions.
 
 | Market | Traders | Long | Short | Long share (traders) | Long notional | Short notional | Long share (notional) | Median leverage |
 |---|---|---|---|---|---|---|---|---|
-| BTC | 147 | 77 | 70 | 52 % | $51.7M | $21.3M | 71 % | 20× |
-| HYPE | 102 | 74 | 28 | 73 % | $18.7M | $2.6M | 88 % | 10× |
-| ETH | 94 | 63 | 31 | 67 % | $16.8M | $3.9M | 81 % | 10× |
-| ZEC | 88 | 61 | 27 | 69 % | $19.9M | $1.9M | 91 % | 10× |
-| ANT (xyz) | 65 | 23 | 42 | 35 % | $1.8M | $4.0M | 31 % | 10× |
-| SOL | 40 | 20 | 20 | 50 % | $2.2M | $1.3M | 63 % | 20× |
-| PUMP | 38 | 18 | 20 | 47 % | $847K | $419K | 67 % | 10× |
-| VVV | 37 | 24 | 13 | 65 % | $2.6M | $694K | 79 % | 3× |
-| NVDA (xyz) | 36 | 31 | 5 | 86 % | $2.1M | $478K | 82 % | 10× |
-| NEAR | 33 | 16 | 17 | 48 % | $494K | $351K | 58 % | 10× |
-| SP500 (xyz) | 30 | 8 | 22 | 27 % | $2.1M | $8.4M | 20 % | 20× |
-| ENA | 27 | 14 | 13 | 52 % | $360K | $58K | 86 % | 10× |
-| XRP | 26 | 8 | 18 | 31 % | $194K | $1.0M | 16 % | 20× |
-| XYZ100 (xyz) | 25 | 9 | 16 | 36 % | $5.5M | $3.3M | 62 % | 20× |
-| LIT | 25 | 11 | 14 | 44 % | $279K | $197K | 59 % | 5× |
-| GOOGL (xyz) | 24 | 23 | 1 | 96 % | $2.1M | $0 | 100 % | 20× |
-| ADA | 23 | 7 | 16 | 30 % | $267K | $398K | 40 % | 10× |
-| STRK | 23 | 13 | 10 | 57 % | $353K | $125K | 74 % | 5× |
-| XMR | 19 | 5 | 14 | 26 % | $34K | $185K | 16 % | 5× |
-| DOGE | 18 | 4 | 14 | 22 % | $206K | $146K | 59 % | 10× |
-| WLD | 18 | 7 | 11 | 39 % | $40K | $52K | 43 % | 10× |
-| LTC | 17 | 3 | 14 | 18 % | $18K | $237K | 7 % | 10× |
-| UNI | 17 | 7 | 10 | 41 % | $28K | $89K | 24 % | 10× |
-| GOLD (xyz) | 16 | 14 | 2 | 88 % | $3.9M | $128K | 97 % | 20× |
-| TRX | 16 | 8 | 8 | 50 % | $217K | $71K | 75 % | 10× |
+| BTC | 132 | 71 | 61 | 54 % | $53.3M | $20.1M | 73 % | 20× |
+| ZEC | 98 | 76 | 22 | 78 % | $26.3M | $1.7M | 94 % | 10× |
+| HYPE | 96 | 62 | 34 | 65 % | $14.8M | $7.1M | 68 % | 10× |
+| ETH | 83 | 55 | 28 | 66 % | $15.9M | $13.6M | 54 % | 13× |
+| ANT (xyz) | 55 | 19 | 36 | 35 % | $1.7M | $3.2M | 35 % | 10× |
+| SOL | 38 | 19 | 19 | 50 % | $2.0M | $1.6M | 56 % | 20× |
+| VVV | 36 | 25 | 11 | 69 % | $2.9M | $1.6M | 65 % | 3× |
+| NEAR | 36 | 23 | 13 | 64 % | $857K | $1.8M | 33 % | 10× |
+| PUMP | 33 | 19 | 14 | 58 % | $834K | $423K | 66 % | 10× |
+| LIT | 32 | 16 | 16 | 50 % | $566K | $190K | 75 % | 5× |
+| NVDA (xyz) | 30 | 27 | 3 | 90 % | $2.2M | $407K | 84 % | 10× |
+| SP500 (xyz) | 27 | 7 | 20 | 26 % | $1.9M | $8.9M | 18 % | 20× |
+| XRP | 25 | 8 | 17 | 32 % | $52K | $1.3M | 4 % | 20× |
+| ENA | 25 | 15 | 10 | 60 % | $354K | $29K | 92 % | 10× |
+| TAO | 22 | 9 | 13 | 41 % | $163K | $526K | 24 % | 5× |
+| ADA | 22 | 6 | 16 | 27 % | $268K | $401K | 40 % | 10× |
+| XYZ100 (xyz) | 21 | 8 | 13 | 38 % | $5.4M | $3.0M | 64 % | 20× |
+| STRK | 21 | 11 | 10 | 52 % | $437K | $123K | 78 % | 5× |
+| GOOGL (xyz) | 20 | 19 | 1 | 95 % | $1.7M | $0 | 100 % | 20× |
+| XMR | 19 | 6 | 13 | 32 % | $37K | $173K | 18 % | 5× |
+| GOLD (xyz) | 17 | 15 | 2 | 88 % | $5.2M | $128K | 98 % | 20× |
+| WLD | 17 | 8 | 9 | 47 % | $289K | $31K | 90 % | 10× |
+| LTC | 17 | 3 | 14 | 18 % | $17K | $230K | 7 % | 10× |
+| UNI | 17 | 6 | 11 | 35 % | $50K | $93K | 35 % | 10× |
+| kPEPE | 16 | 7 | 9 | 44 % | $69K | $45K | 60 % | 10× |
 
 ### By market — the 100 largest 30-day PnL
 
-The 100 tracked wallets with the largest profit in dollars over the last 30 days; 82 had open positions (47 net long, 35 net short).
+The 100 tracked wallets with the largest profit in dollars over the last 30 days; 86 had open positions (51 net long, 35 net short).
 
 | Market | Traders | Long | Short | Long share (traders) | Long notional | Short notional | Long share (notional) | Median leverage |
 |---|---|---|---|---|---|---|---|---|
-| BTC | 41 | 15 | 26 | 37 % | $38.7M | $14.2M | 73 % | 20× |
-| ETH | 24 | 15 | 9 | 63 % | $10.0M | $2.6M | 79 % | 20× |
-| ZEC | 21 | 13 | 8 | 62 % | $16.7M | $1.4M | 92 % | 10× |
-| HYPE | 21 | 15 | 6 | 71 % | $13.4M | $1.2M | 92 % | 10× |
-| ANT (xyz) | 12 | 7 | 5 | 58 % | $763K | $923K | 45 % | 10× |
-| VVV | 9 | 7 | 2 | 78 % | $2.2M | $686 | 100 % | 3× |
-| GOOGL (xyz) | 9 | 9 | 0 | 100 % | $1.2M | $0 | 100 % | 10× |
-| SOL | 9 | 1 | 8 | 11 % | $2K | $1.1M | 0 % | 20× |
-| XRP | 8 | 2 | 6 | 25 % | $8K | $707K | 1 % | 20× |
-| XYZ100 (xyz) | 7 | 4 | 3 | 57 % | $4.1M | $1.6M | 72 % | 30× |
-| SP500 (xyz) | 7 | 1 | 6 | 14 % | $715K | $5.0M | 12 % | 20× |
-| ADA | 7 | 3 | 4 | 43 % | $235K | $231K | 50 % | 10× |
-| PUMP | 7 | 3 | 4 | 43 % | $321K | $115K | 74 % | 5× |
-| GOLD (xyz) | 6 | 6 | 0 | 100 % | $3.2M | $0 | 100 % | 20× |
-| NEAR | 6 | 4 | 2 | 67 % | $168K | $115K | 59 % | 10× |
+| BTC | 35 | 13 | 22 | 37 % | $45.8M | $12.9M | 78 % | 20× |
+| ZEC | 31 | 23 | 8 | 74 % | $22.8M | $1.3M | 95 % | 10× |
+| HYPE | 25 | 12 | 13 | 48 % | $10.0M | $5.0M | 67 % | 10× |
+| ETH | 22 | 13 | 9 | 59 % | $11.0M | $12.5M | 47 % | 20× |
+| SOL | 12 | 3 | 9 | 25 % | $254K | $1.4M | 15 % | 20× |
+| VVV | 11 | 7 | 4 | 64 % | $2.5M | $1.5M | 63 % | 3× |
+| ANT (xyz) | 11 | 7 | 4 | 64 % | $695K | $838K | 45 % | 10× |
+| NEAR | 10 | 7 | 3 | 70 % | $485K | $1.7M | 23 % | 10× |
+| GOLD (xyz) | 9 | 9 | 0 | 100 % | $4.6M | $0 | 100 % | 20× |
+| XRP | 9 | 2 | 7 | 22 % | $8K | $977K | 1 % | 20× |
+| PUMP | 7 | 3 | 4 | 43 % | $356K | $150K | 70 % | 10× |
+| LIT | 7 | 6 | 1 | 86 % | $370K | $111K | 77 % | 5× |
+| ADA | 7 | 3 | 4 | 43 % | $238K | $231K | 51 % | 10× |
+| SP500 (xyz) | 6 | 1 | 5 | 17 % | $811K | $5.0M | 14 % | 30× |
+| NVDA (xyz) | 6 | 5 | 1 | 83 % | $870K | $399K | 69 % | 10× |
 
 ## Biggest new positions of the last 24 hours
 
@@ -72,14 +72,14 @@ Positions of $100,000 or more opened in the last 24 hours by tracked wallets in 
 
 | Opened (UTC) | Market | Side | Size | Leverage | Trader's 30-day ROI | Wallet |
 |---|---|---|---|---|---|---|
-| 12-28 23:30 | BTC | short | $962K | 20× | +37 % | [open in Telegram](https://t.me/stratidex_bot?start=w_83318-s-ghls) |
-| 12-28 16:28 | BTC | short | $867K | 13× | +225 % | [open in Telegram](https://t.me/stratidex_bot?start=w_95423-s-ghls) |
-| 12-28 13:21 | BTC | short | $709K | 10× | +72 % | [open in Telegram](https://t.me/stratidex_bot?start=w_75998-s-ghls) |
-| 12-28 22:20 | BTC | short | $603K | 40× | +67 % | [open in Telegram](https://t.me/stratidex_bot?start=w_97488-s-ghls) |
-| 12-28 21:16 | BTC | short | $505K | 10× | +192 % | [open in Telegram](https://t.me/stratidex_bot?start=w_69702-s-ghls) |
-| 12-29 05:55 | BTC | long | $463K | 40× | +15 % | [open in Telegram](https://t.me/stratidex_bot?start=w_103490-s-ghls) |
-| 12-28 20:31 | BTC | long | $421K | 2× | +21 % | [open in Telegram](https://t.me/stratidex_bot?start=w_73980-s-ghls) |
-| 12-28 16:52 | BTC | short | $395K | 12× | +14 % | [open in Telegram](https://t.me/stratidex_bot?start=w_105150-s-ghls) |
+| 12-29 17:55 | HYPE | short | $1.6M | 10× | +20 % | [open in Telegram](https://t.me/stratidex_bot?start=w_99318-s-ghls) |
+| 12-30 03:54 | BTC | long | $1.2M | 10× | +70 % | [open in Telegram](https://t.me/stratidex_bot?start=w_75998-s-ghls) |
+| 12-29 18:24 | BTC | short | $1.2M | 40× | +15 % | [open in Telegram](https://t.me/stratidex_bot?start=w_103490-s-ghls) |
+| 12-30 00:55 | BTC | long | $963K | 40× | +120 % | [open in Telegram](https://t.me/stratidex_bot?start=w_72353-s-ghls) |
+| 12-29 15:54 | ZEC | long | $805K | 4× | +23 % | [open in Telegram](https://t.me/stratidex_bot?start=w_42930-s-ghls) |
+| 12-29 16:12 | ZEC | long | $802K | 4× | +23 % | [open in Telegram](https://t.me/stratidex_bot?start=w_42930-s-ghls) |
+| 12-29 15:31 | ZEC | long | $752K | 4× | +23 % | [open in Telegram](https://t.me/stratidex_bot?start=w_42930-s-ghls) |
+| 12-29 20:51 | BTC | long | $719K | 40× | +120 % | [open in Telegram](https://t.me/stratidex_bot?start=w_72353-s-ghls) |
 
 ## Files
 
@@ -89,19 +89,19 @@ Positions of $100,000 or more opened in the last 24 hours by tracked wallets in 
 ## Method
 
 - **Tracked wallets.** StratiDex's radar screens the accounts of Hyperliquid's public leaderboard
-  (`https://stats-data.hyperliquid.xyz/Mainnet/leaderboard`, 45,000+ accounts) and keeps a few hundred of them; 604 on 2026-12-29.
+  (`https://stats-data.hyperliquid.xyz/Mainnet/leaderboard`, 45,000+ accounts) and keeps a few hundred of them; 596 on 2026-12-30.
 - **In profit over 30 days.** A tracked wallet whose 30-day ROI, as Hyperliquid reports it, is above zero.
 - **Long share (traders).** Wallets long on the market, over the wallets holding it. A market is listed from 5 traders.
 - **Long share (notional).** Long notional over long plus short notional, in US dollars.
 - **Net long.** A wallet whose long notional across all its positions exceeds its short notional.
-- **Freshness.** Positions are read wallet by wallet around the clock; when this file was generated, the median reading was 8.4 hours old.
+- **Freshness.** Positions are read wallet by wallet around the clock; when this file was generated, the median reading was 5.5 hours old.
 - Markets named `NVDA (xyz)` are builder-deployed perps (HIP-3): stocks, indices and commodities.
 
 ## License and citation
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to reuse with attribution.
 
-Cite as: *StratiDex, Hyperliquid long/short ratio of profitable traders, 2026-12-29, https://github.com/stratidex/hyperliquid-long-short-ratio*
+Cite as: *StratiDex, Hyperliquid long/short ratio of profitable traders, 2026-12-30, https://github.com/stratidex/hyperliquid-long-short-ratio*
 
 Related data: [Hyperliquid trader statistics](https://github.com/stratidex/hyperliquid-trader-stats) — how many Hyperliquid traders make money, updated daily.
 
